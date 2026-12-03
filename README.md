@@ -15,6 +15,8 @@ evidence** for the DISCOM (optionally rewritten in Hindi/other languages by an N
 | NVIDIA LLM rewrite | Code path tested with a fake LLM; **not tested against the real API** (needs your key) |
 | ESP32 firmware | **Not compiled or run on hardware yet** |
 
+**Next steps (device test, user interviews, pilot): see [docs/field-kit.md](docs/field-kit.md).**
+
 ## Run it
 
 ```bash
